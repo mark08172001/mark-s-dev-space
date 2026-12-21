@@ -61,14 +61,14 @@ const Index = () => {
             startHeight={70}
             useWindowScroll
           >
-            <div className="max-w-2xl space-y-3 text-white">
-              <p className="font-mono text-xs uppercase tracking-[0.2em] text-white/75">
+            <div className="max-w-2xl space-y-3 text-foreground">
+              <p className="font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground">
                 Baguio City · Project Development Officer I &amp; Full-Stack Dev
               </p>
               <h2 className="font-serif-display text-4xl sm:text-5xl md:text-6xl font-normal">
                 Software built to stay dependable in the real world.
               </h2>
-              <p className="text-sm sm:text-base text-white/80 leading-relaxed">
+              <p className="text-sm sm:text-base text-muted-foreground leading-relaxed">
                 Bridging full-stack development, data validation, and QA/QC discipline—turning complex program workflows into clean, reliable systems.
               </p>
             </div>
