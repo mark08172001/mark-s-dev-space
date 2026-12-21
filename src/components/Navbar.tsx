@@ -37,10 +37,8 @@ const Navbar = () => {
 
   return (
     <header
-      className={`sticky top-0 z-40 transition-colors duration-200 ${
-        scrolled
-          ? 'bg-background/85 backdrop-blur-md border-b border-border'
-          : 'bg-background/60 backdrop-blur-sm border-b border-transparent'
+      className={`sticky top-0 z-40 bg-background transition-colors duration-200 ${
+        scrolled ? 'border-b border-border' : 'border-b border-transparent'
       }`}
     >
       <div className="editorial-container h-16 flex items-center justify-between">

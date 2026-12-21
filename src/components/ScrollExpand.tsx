@@ -146,13 +146,15 @@ const ScrollExpand = ({
 
     const measure = () => {
       const c = propsRef.current;
-      stageH = c.useWindowScroll ? window.innerHeight : root.clientHeight;
+      const topOffset = c.useWindowScroll ? 64 : 0;
+      stageH = c.useWindowScroll ? Math.max(320, window.innerHeight - topOffset) : root.clientHeight;
       if (stageH <= 0) return;
+      stage.style.top = `${topOffset}px`;
       stage.style.height = `${stageH}px`;
       track.style.height = `${stageH * (1 + Math.max(0, c.scrollDistance) + Math.max(0, c.holdDistance))}px`;
 
       const w = root.clientWidth || stageH;
-      stage.style.setProperty('--se-title-size', `${clamp(w * 0.075, 20, 84)}px`);
+      stage.style.setProperty('--se-title-size', `${clamp(w * 0.055, 24, 68)}px`);
     };
 
     const readProgress = () => {
@@ -161,7 +163,7 @@ const ScrollExpand = ({
       const span = stageH * Math.max(0.01, c.scrollDistance);
       if (c.useWindowScroll) {
         const top = track.getBoundingClientRect().top;
-        return clamp(-top / span, 0, 1);
+        return clamp((64 - top) / span, 0, 1);
       }
       return clamp(root.scrollTop / span, 0, 1);
     };

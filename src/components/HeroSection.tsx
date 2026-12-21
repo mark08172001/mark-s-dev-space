@@ -6,11 +6,12 @@ const HeroSection = () => {
   const dragY = useMotionValue(0);
   const badgeRotate = useTransform(dragX, [-160, 160], [-14, 14]);
   const strapPath = useTransform([dragX, dragY], ([x, y]: number[]) => {
+    const startY = -140;
     const endX = 160 + x;
-    const endY = Math.max(8, 48 + y);
+    const endY = Math.max(startY + 24, 48 + y);
     const ctrlX = 160 + x * 0.35;
-    const ctrlY = endY * 0.5;
-    return `M 160 0 Q ${ctrlX} ${ctrlY} ${endX} ${endY}`;
+    const ctrlY = (startY + endY) * 0.5;
+    return `M 160 ${startY} Q ${ctrlX} ${ctrlY} ${endX} ${endY}`;
   });
   return (
     <section className="pt-16 pb-20 md:pt-24 md:pb-28">
@@ -149,9 +150,12 @@ const HeroSection = () => {
                   </div>
 
                   <div className="py-5 border-b border-border flex flex-col items-center text-center gap-1.5">
-                    <div className="w-16 h-16 rounded-full border border-border bg-background flex items-center justify-center font-serif-display text-2xl text-foreground">
-                      MP
-                    </div>
+                    <img
+                      src="/profile-avatar.jpg"
+                      alt="Mark TJ T. Permison"
+                      draggable={false}
+                      className="w-20 h-20 rounded-full object-cover border border-border bg-background"
+                    />
                     <p className="text-sm font-medium text-foreground mt-2">
                       Mark TJ T. Permison
                     </p>
