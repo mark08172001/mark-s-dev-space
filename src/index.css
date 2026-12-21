@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
 
 @tailwind base;
 @tailwind components;
@@ -6,458 +6,106 @@
 
 @layer base {
   :root {
-    /* VS Code Dark Theme (default) */
-    --background: 220 13% 18%;
-    --foreground: 220 13% 91%;
+    --background: 42 25% 97%;
+    --foreground: 24 8% 10%;
 
-    --card: 220 13% 21%;
-    --card-foreground: 220 13% 91%;
+    --card: 40 20% 95%;
+    --card-foreground: 24 8% 10%;
 
-    --popover: 220 13% 21%;
-    --popover-foreground: 220 13% 91%;
+    --popover: 42 25% 97%;
+    --popover-foreground: 24 8% 10%;
 
-    --primary: 207 90% 61%;
-    --primary-foreground: 220 13% 10%;
+    --primary: 24 8% 10%;
+    --primary-foreground: 42 25% 97%;
 
-    --secondary: 220 13% 26%;
-    --secondary-foreground: 220 13% 91%;
+    --secondary: 40 14% 91%;
+    --secondary-foreground: 24 8% 14%;
 
-    --muted: 220 13% 24%;
-    --muted-foreground: 220 13% 56%;
+    --muted: 40 14% 92%;
+    --muted-foreground: 24 5% 44%;
 
-    --accent: 95 80% 55%;
-    --accent-foreground: 220 13% 10%;
+    --accent: 16 65% 46%;
+    --accent-foreground: 42 25% 97%;
 
-    --destructive: 0 72% 63%;
-    --destructive-foreground: 220 13% 91%;
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 98%;
 
-    --warning: 38 92% 50%;
-    --warning-foreground: 220 13% 10%;
+    --border: 36 12% 86%;
+    --input: 36 12% 86%;
+    --ring: 24 8% 10%;
 
-    --border: 220 13% 28%;
-    --input: 220 13% 26%;
-    --ring: 207 90% 61%;
-
-    --radius: 0.25rem;
-
-    /* VS Code specific tokens */
-    --vscode-titlebar: 220 13% 14%;
-    --vscode-sidebar: 220 13% 16%;
-    --vscode-editor: 220 13% 18%;
-    --vscode-terminal: 220 13% 12%;
-    --vscode-tab-active: 220 13% 18%;
-    --vscode-tab-inactive: 220 13% 15%;
-    --vscode-statusbar: 234 68% 42%;
-    --vscode-line-number: 220 13% 38%;
-    --vscode-selection: 210 50% 30%;
-    --vscode-minimap: 220 13% 22%;
-
-    /* Syntax colors */
-    --syntax-keyword: 286 60% 67%;
-    --syntax-string: 95 80% 55%;
-    --syntax-number: 29 80% 64%;
-    --syntax-function: 42 85% 68%;
-    --syntax-variable: 207 90% 61%;
-    --syntax-comment: 220 13% 45%;
-    --syntax-type: 170 70% 55%;
-    --syntax-operator: 220 13% 91%;
-
-    --gradient-primary: linear-gradient(135deg, hsl(207 90% 61%), hsl(286 60% 67%));
-    --gradient-card: linear-gradient(135deg, hsl(220 13% 21%), hsl(220 13% 19%));
-    --gradient-hero: linear-gradient(180deg, hsl(220 13% 14%), hsl(220 13% 18%));
-    --shadow-elegant: 0 4px 20px hsl(0 0% 0% / 0.4);
-    --shadow-card: 0 2px 12px hsl(0 0% 0% / 0.3);
-
-    --sidebar-background: 220 13% 16%;
-    --sidebar-foreground: 220 13% 91%;
-    --sidebar-primary: 207 90% 61%;
-    --sidebar-primary-foreground: 220 13% 10%;
-    --sidebar-accent: 220 13% 24%;
-    --sidebar-accent-foreground: 220 13% 91%;
-    --sidebar-border: 220 13% 28%;
-    --sidebar-ring: 207 90% 61%;
+    --radius: 0.375rem;
   }
 
-  /* Monokai Theme */
-  [data-theme="monokai"] {
-    --background: 70 8% 15%;
-    --foreground: 60 30% 96%;
+  .dark {
+    --background: 24 8% 7%;
+    --foreground: 40 18% 93%;
 
-    --card: 70 8% 18%;
-    --card-foreground: 60 30% 96%;
+    --card: 24 7% 10%;
+    --card-foreground: 40 18% 93%;
 
-    --popover: 70 8% 18%;
-    --popover-foreground: 60 30% 96%;
+    --popover: 24 7% 10%;
+    --popover-foreground: 40 18% 93%;
 
-    --primary: 80 76% 53%;
-    --primary-foreground: 70 8% 10%;
+    --primary: 40 18% 93%;
+    --primary-foreground: 24 8% 7%;
 
-    --secondary: 70 8% 22%;
-    --secondary-foreground: 60 30% 96%;
+    --secondary: 24 6% 15%;
+    --secondary-foreground: 40 18% 93%;
 
-    --muted: 70 8% 20%;
-    --muted-foreground: 50 5% 55%;
+    --muted: 24 6% 14%;
+    --muted-foreground: 36 8% 60%;
 
-    --accent: 338 95% 56%;
-    --accent-foreground: 60 30% 96%;
+    --accent: 18 72% 58%;
+    --accent-foreground: 24 8% 7%;
 
-    --destructive: 0 72% 63%;
-    --destructive-foreground: 60 30% 96%;
+    --destructive: 0 62% 50%;
+    --destructive-foreground: 0 0% 98%;
 
-    --warning: 38 92% 50%;
-    --warning-foreground: 70 8% 10%;
-
-    --border: 70 8% 24%;
-    --input: 70 8% 22%;
-    --ring: 80 76% 53%;
-
-    --vscode-titlebar: 70 8% 11%;
-    --vscode-sidebar: 70 8% 13%;
-    --vscode-editor: 70 8% 15%;
-    --vscode-terminal: 70 8% 10%;
-    --vscode-tab-active: 70 8% 15%;
-    --vscode-tab-inactive: 70 8% 12%;
-    --vscode-statusbar: 261 50% 38%;
-    --vscode-line-number: 50 5% 38%;
-    --vscode-selection: 210 30% 25%;
-    --vscode-minimap: 70 8% 19%;
-
-    --syntax-keyword: 338 95% 56%;
-    --syntax-string: 54 70% 68%;
-    --syntax-number: 261 100% 75%;
-    --syntax-function: 80 76% 53%;
-    --syntax-variable: 187 73% 57%;
-    --syntax-comment: 50 5% 42%;
-    --syntax-type: 187 73% 57%;
-    --syntax-operator: 338 95% 56%;
-
-    --gradient-primary: linear-gradient(135deg, hsl(80 76% 53%), hsl(338 95% 56%));
-    --gradient-card: linear-gradient(135deg, hsl(70 8% 18%), hsl(70 8% 16%));
-    --gradient-hero: linear-gradient(180deg, hsl(70 8% 11%), hsl(70 8% 15%));
-    --shadow-elegant: 0 4px 20px hsl(0 0% 0% / 0.4);
-    --shadow-card: 0 2px 12px hsl(0 0% 0% / 0.3);
-
-    --sidebar-background: 70 8% 13%;
-    --sidebar-foreground: 60 30% 96%;
-    --sidebar-primary: 80 76% 53%;
-    --sidebar-primary-foreground: 70 8% 10%;
-    --sidebar-accent: 70 8% 20%;
-    --sidebar-accent-foreground: 60 30% 96%;
-    --sidebar-border: 70 8% 24%;
-    --sidebar-ring: 80 76% 53%;
+    --border: 24 6% 19%;
+    --input: 24 6% 19%;
+    --ring: 40 18% 93%;
   }
 
-  /* Light Theme */
-  [data-theme="light"] {
-    --background: 0 0% 96%;
-    --foreground: 220 13% 18%;
-
-    --card: 0 0% 100%;
-    --card-foreground: 220 13% 18%;
-
-    --popover: 0 0% 100%;
-    --popover-foreground: 220 13% 18%;
-
-    --primary: 207 90% 45%;
-    --primary-foreground: 0 0% 100%;
-
-    --secondary: 220 13% 90%;
-    --secondary-foreground: 220 13% 18%;
-
-    --muted: 220 13% 92%;
-    --muted-foreground: 220 13% 46%;
-
-    --accent: 207 90% 45%;
-    --accent-foreground: 0 0% 100%;
-
-    --destructive: 0 72% 50%;
-    --destructive-foreground: 0 0% 100%;
-
-    --border: 220 13% 85%;
-    --input: 220 13% 90%;
-    --ring: 207 90% 45%;
-
-    --vscode-titlebar: 220 13% 88%;
-    --vscode-sidebar: 220 13% 94%;
-    --vscode-editor: 0 0% 96%;
-    --vscode-terminal: 220 13% 92%;
-    --vscode-tab-active: 0 0% 100%;
-    --vscode-tab-inactive: 220 13% 92%;
-    --vscode-statusbar: 207 90% 45%;
-    --vscode-line-number: 220 13% 70%;
-    --vscode-selection: 207 50% 85%;
-    --vscode-minimap: 220 13% 90%;
-
-    --syntax-keyword: 207 90% 45%;
-    --syntax-string: 29 80% 44%;
-    --syntax-number: 95 60% 35%;
-    --syntax-function: 286 60% 45%;
-    --syntax-variable: 207 90% 45%;
-    --syntax-comment: 220 13% 60%;
-    --syntax-type: 170 70% 35%;
-    --syntax-operator: 220 13% 30%;
-
-    --gradient-primary: linear-gradient(135deg, hsl(207 90% 45%), hsl(286 60% 45%));
-    --gradient-card: linear-gradient(135deg, hsl(0 0% 100%), hsl(220 13% 97%));
-    --gradient-hero: linear-gradient(180deg, hsl(220 13% 88%), hsl(0 0% 96%));
-    --shadow-elegant: 0 4px 20px hsl(0 0% 0% / 0.08);
-    --shadow-card: 0 2px 12px hsl(0 0% 0% / 0.06);
-
-    --sidebar-background: 220 13% 94%;
-    --sidebar-foreground: 220 13% 18%;
-    --sidebar-primary: 207 90% 45%;
-    --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 220 13% 90%;
-    --sidebar-accent-foreground: 220 13% 18%;
-    --sidebar-border: 220 13% 85%;
-    --sidebar-ring: 207 90% 45%;
-  }
-
-  /* GitHub Dark Theme */
-  [data-theme="github-dark"] {
-    --background: 215 21% 11%;
-    --foreground: 210 17% 82%;
-
-    --card: 215 19% 14%;
-    --card-foreground: 210 17% 82%;
-
-    --popover: 215 19% 14%;
-    --popover-foreground: 210 17% 82%;
-
-    --primary: 212 92% 62%;
-    --primary-foreground: 215 21% 8%;
-
-    --secondary: 215 19% 18%;
-    --secondary-foreground: 210 17% 82%;
-
-    --muted: 215 19% 16%;
-    --muted-foreground: 215 14% 50%;
-
-    --accent: 130 60% 55%;
-    --accent-foreground: 215 21% 8%;
-
-    --destructive: 0 72% 63%;
-    --destructive-foreground: 210 17% 82%;
-
-    --border: 215 19% 22%;
-    --input: 215 19% 18%;
-    --ring: 212 92% 62%;
-
-    --vscode-titlebar: 215 21% 8%;
-    --vscode-sidebar: 215 21% 10%;
-    --vscode-editor: 215 21% 11%;
-    --vscode-terminal: 215 21% 8%;
-    --vscode-tab-active: 215 21% 11%;
-    --vscode-tab-inactive: 215 21% 9%;
-    --vscode-statusbar: 212 92% 35%;
-    --vscode-line-number: 215 14% 35%;
-    --vscode-selection: 212 40% 25%;
-    --vscode-minimap: 215 19% 15%;
-
-    --syntax-keyword: 340 82% 66%;
-    --syntax-string: 195 70% 60%;
-    --syntax-number: 195 70% 60%;
-    --syntax-function: 270 60% 70%;
-    --syntax-variable: 212 92% 62%;
-    --syntax-comment: 215 14% 42%;
-    --syntax-type: 130 60% 55%;
-    --syntax-operator: 340 82% 66%;
-
-    --gradient-primary: linear-gradient(135deg, hsl(212 92% 62%), hsl(270 60% 70%));
-    --gradient-card: linear-gradient(135deg, hsl(215 19% 14%), hsl(215 19% 12%));
-    --gradient-hero: linear-gradient(180deg, hsl(215 21% 8%), hsl(215 21% 11%));
-    --shadow-elegant: 0 4px 20px hsl(0 0% 0% / 0.5);
-    --shadow-card: 0 2px 12px hsl(0 0% 0% / 0.4);
-
-    --sidebar-background: 215 21% 10%;
-    --sidebar-foreground: 210 17% 82%;
-    --sidebar-primary: 212 92% 62%;
-    --sidebar-primary-foreground: 215 21% 8%;
-    --sidebar-accent: 215 19% 16%;
-    --sidebar-accent-foreground: 210 17% 82%;
-    --sidebar-border: 215 19% 22%;
-    --sidebar-ring: 212 92% 62%;
-  }
-}
-
-@layer base {
   * {
     @apply border-border;
   }
 
   html {
     scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
   }
 
   body {
-    @apply bg-background text-foreground antialiased;
-    font-family: 'Inter', sans-serif;
+    @apply bg-background text-foreground;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
   }
 
-  h1, h2, h3, h4, h5, h6 {
+  h1, h2, .font-serif-display {
+    font-family: 'Instrument Serif', Georgia, serif;
+    letter-spacing: -0.02em;
+  }
+
+  .font-mono {
     font-family: 'JetBrains Mono', monospace;
-  }
-
-  /* Custom scrollbar - VS Code style */
-  ::-webkit-scrollbar {
-    width: 10px;
-  }
-  ::-webkit-scrollbar-track {
-    background: hsl(var(--vscode-editor));
-  }
-  ::-webkit-scrollbar-thumb {
-    background: hsl(var(--muted-foreground) / 0.3);
-    border-radius: 0;
-  }
-  ::-webkit-scrollbar-thumb:hover {
-    background: hsl(var(--muted-foreground) / 0.5);
   }
 }
 
 @layer components {
-  .glass-card {
-    @apply bg-card border border-border rounded-sm;
-    box-shadow: var(--shadow-card);
+  .editorial-section {
+    @apply py-20 md:py-28 border-t border-border;
   }
 
-  .gradient-text {
-    @apply bg-clip-text text-transparent;
-    background-image: var(--gradient-primary);
+  .editorial-container {
+    @apply max-w-5xl mx-auto px-6 md:px-10;
   }
 
-  .syntax-keyword { color: hsl(var(--syntax-keyword)); }
-  .syntax-string { color: hsl(var(--syntax-string)); }
-  .syntax-number { color: hsl(var(--syntax-number)); }
-  .syntax-function { color: hsl(var(--syntax-function)); }
-  .syntax-variable { color: hsl(var(--syntax-variable)); }
-  .syntax-comment { color: hsl(var(--syntax-comment)); }
-  .syntax-type { color: hsl(var(--syntax-type)); }
-
-  .vscode-panel {
-    background: hsl(var(--vscode-editor));
-    border: 1px solid hsl(var(--border));
+  .editorial-kicker {
+    @apply font-mono text-[11px] uppercase tracking-[0.18em] text-muted-foreground;
   }
 
-  .vscode-sidebar {
-    background: hsl(var(--vscode-sidebar));
-    border-right: 1px solid hsl(var(--border));
+  .editorial-link {
+    @apply inline-flex items-center gap-1.5 text-sm font-medium text-foreground underline decoration-border underline-offset-4 hover:decoration-foreground transition-colors;
   }
-
-  .vscode-tab {
-    @apply px-4 py-2 text-sm font-mono cursor-pointer transition-colors;
-    background: hsl(var(--vscode-tab-inactive));
-    color: hsl(var(--muted-foreground));
-    border-right: 1px solid hsl(var(--border));
-  }
-
-  .vscode-tab.active {
-    background: hsl(var(--vscode-tab-active));
-    color: hsl(var(--foreground));
-    border-top: 2px solid hsl(var(--primary));
-  }
-
-  .vscode-statusbar {
-    background: hsl(var(--vscode-statusbar));
-    color: hsl(0 0% 100%);
-  }
-
-  .line-number {
-    color: hsl(var(--vscode-line-number));
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 0.8rem;
-    user-select: none;
-    min-width: 3rem;
-    text-align: right;
-    padding-right: 1rem;
-  }
-
-  .code-line {
-    @apply flex items-start py-0.5 px-2;
-    font-family: 'JetBrains Mono', monospace;
-  }
-
-  .code-line:hover {
-    background: hsl(var(--vscode-selection) / 0.3);
-  }
-
-  .nav-link {
-    @apply relative text-muted-foreground hover:text-foreground transition-colors duration-300 font-mono text-sm;
-  }
-
-  .nav-link::after {
-    content: '';
-    @apply absolute -bottom-1 left-0 w-0 h-0.5 transition-all duration-300;
-    background: hsl(var(--primary));
-  }
-
-  .nav-link:hover::after {
-    @apply w-full;
-  }
-
-  .formal-button {
-    @apply relative overflow-hidden transition-all duration-300;
-    box-shadow: var(--shadow-elegant);
-  }
-
-  .formal-button:hover {
-    box-shadow: 0 6px 24px hsl(207 90% 61% / 0.3);
-    transform: translateY(-2px);
-  }
-
-  .hover-lift {
-    @apply transition-all duration-300;
-  }
-
-  .hover-lift:hover {
-    transform: translateY(-4px);
-    box-shadow: var(--shadow-elegant);
-  }
-
-  .terminal-text {
-    font-family: 'JetBrains Mono', monospace;
-  }
-
-  .breadcrumb {
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 0.75rem;
-    color: hsl(var(--muted-foreground));
-  }
-}
-
-@layer utilities {
-  @keyframes fadeInUp {
-    from {
-      opacity: 0;
-      transform: translateY(30px);
-    }
-    to {
-      opacity: 1;
-      transform: translateY(0);
-    }
-  }
-
-  @keyframes blink {
-    0%, 100% { opacity: 1; }
-    50% { opacity: 0; }
-  }
-
-  @keyframes typing {
-    from { width: 0; }
-    to { width: 100%; }
-  }
-
-  .animate-blink {
-    animation: blink 1s step-end infinite;
-  }
-
-  .section-fade-in {
-    animation: fadeInUp 0.8s ease-out forwards;
-    opacity: 0;
-  }
-
-  .delay-100 { animation-delay: 0.1s; }
-  .delay-200 { animation-delay: 0.2s; }
-  .delay-300 { animation-delay: 0.3s; }
-  .delay-400 { animation-delay: 0.4s; }
-  .delay-500 { animation-delay: 0.5s; }
 }
