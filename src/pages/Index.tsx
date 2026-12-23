@@ -7,13 +7,14 @@ import SkillsSection from '@/components/SkillsSection';
 import ProjectsSection from '@/components/ProjectsSection';
 import ScrollExpand from '@/components/ScrollExpand';
 import ParticleRays from '@/components/ParticleRays';
+import EditorialLoader from '@/components/EditorialLoader';
 import EducationSection from '@/components/EducationSection';
 import CertificationsSection from '@/components/CertificationsSection';
 import ContactSection from '@/components/ContactSection';
 import Footer from '@/components/Footer';
 
 const Index = () => {
-  const [isDark, setIsDark] = useState(false);
+  const [isDark, setIsDark] = useState(true);
 
   useEffect(() => {
     const syncTheme = () => {
@@ -31,6 +32,7 @@ const Index = () => {
 
   return (
     <div className="min-h-screen bg-background text-foreground flex flex-col relative">
+      <EditorialLoader />
       <div className="fixed inset-0 z-0 pointer-events-none">
         <ParticleRays
           color={isDark ? '#5b8def' : '#2b4c7e'}

@@ -1,5 +1,6 @@
 import { ArrowUpRight } from 'lucide-react';
 import { motion } from 'framer-motion';
+import GitHubContributions from './GitHubContributions';
 
 const projects = [
   {
@@ -98,6 +99,8 @@ const ProjectsSection = () => {
             </motion.a>
           ))}
         </div>
+
+        <GitHubContributions />
       </div>
     </section>
   );
