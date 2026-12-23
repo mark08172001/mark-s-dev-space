@@ -15,7 +15,8 @@ const Navbar = () => {
   const [isDark, setIsDark] = useState(true);
 
   useEffect(() => {
-    const saved = localStorage.getItem('portfolio-theme');
+    localStorage.removeItem('portfolio-theme');
+    const saved = localStorage.getItem('portfolio-theme-v2');
     const dark = saved ? saved === 'dark' : true;
     setIsDark(dark);
     document.documentElement.classList.toggle('dark', dark);
@@ -31,7 +32,7 @@ const Navbar = () => {
     const next = !isDark;
     setIsDark(next);
     document.documentElement.classList.toggle('dark', next);
-    localStorage.setItem('portfolio-theme', next ? 'dark' : 'light');
+    localStorage.setItem('portfolio-theme-v2', next ? 'dark' : 'light');
   };
 
   return (
